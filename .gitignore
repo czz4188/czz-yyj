@@ -1,0 +1,26 @@
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 依赖文件
+node_modules/
+
+# 构建文件
+dist/
+build/
+
+# 其他
+*.bak
+*.backup
